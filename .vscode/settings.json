@@ -1,0 +1,177 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#001adb",
+        "activityBar.background": "#001adb",
+        "activityBar.foreground": "#e7e7e7",
+        "activityBar.inactiveForeground": "#e7e7e799",
+        "activityBarBadge.background": "#200004",
+        "activityBarBadge.foreground": "#e7e7e7",
+        "commandCenter.border": "#e7e7e799",
+        "sash.hoverBorder": "#001adb",
+        "statusBar.background": "#0014a8",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#001adb",
+        "statusBarItem.remoteBackground": "#0014a8",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#0014a8",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#0014a899",
+        "titleBar.inactiveForeground": "#e7e7e799",
+        "editorGroup.border": "#001adb",
+        "panel.border": "#001adb",
+        "sideBar.border": "#001adb",
+        "statusBar.border": "#0014a8",
+        "statusBar.debuggingBackground": "#a89400",
+        "statusBar.debuggingBorder": "#a89400",
+        "statusBar.debuggingForeground": "#15202b",
+        "tab.activeBorder": "#001adb",
+        "titleBar.border": "#0014a8"
+    },
+    "peacock.color": "#0014a8",
+    "liveServer.settings.port": 5514,
+    "cSpell.words": [
+        "ashutterstock",
+        "childnodes",
+        "shutterstock"
+    ],
+    "favorites.resources": [
+        {
+            "filePath": "index.html",
+            "group": "Default"
+        },
+        {
+            "filePath": "css/index.scss",
+            "group": "Default"
+        },
+        {
+            "filePath": "css/reset.scss",
+            "group": "Default"
+        },
+        {
+            "filePath": "css/universal.scss",
+            "group": "Default"
+        },
+        {
+            "filePath": "js/index.js",
+            "group": "Default"
+        },
+        {
+            "filePath": "js/myfunctions.js",
+            "group": "Default"
+        },
+        {
+            "filePath": "-.txt",
+            "group": "Default"
+        }
+    ],
+    "better-comments.tags": [
+
+
+
+        
+                
+       
+        {
+            "tag": "_",
+            "color": "#fff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#FF2D00",
+            "bold": false,
+            "italic": false
+        },
+       
+        {
+            "tag": "!",
+            "color": "#fff600",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#FF2D00",
+            "bold": true,
+            "italic": false
+        },
+        {
+            "tag": "~",
+            "color": "#ffffff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#a60606",
+            "bold": false,
+            "italic": false
+        },
+          {
+            "tag": "?",
+            "color": "#ffffff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#006df3",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": ">",
+            "color": "#000000",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#ff8000",
+            "bold": true,
+            "italic": false
+        },
+          {
+            "tag": "<",
+            "color": "#ffffff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#822cce",
+            "bold": false,
+            "italic": false
+        },
+
+        {
+            "tag": "^",
+            "color": "#ffffff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#e8338d",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "$",
+            "color": "#000",
+            "strikethrough": true,
+            "underline": false,
+            "backgroundColor": "#fff600",
+            "bold": false,
+            "italic": false
+        },
+    
+        {
+            "tag": "*",
+            "color": "#000",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "$",
+            "color": "#000",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "transparent",
+            "bold": false,
+            "italic": false
+        },
+        {
+            "tag": "-",
+            "color": "#fff",
+            "strikethrough": false,
+            "underline": false,
+            "backgroundColor": "#000",
+            "bold": true,
+            "italic": false
+        },
+    ]
+}
